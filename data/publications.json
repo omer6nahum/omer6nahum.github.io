@@ -1,4 +1,17 @@
 [
+    {
+    "title": "The Many Homes of Multidisciplinary AI: The Publication Dilemma and Scientific Exchange",
+    "authors": ["Omer Nahum*", "Lotem Peled-Cohen*", "Mahmoud Jabarin", "Maya Zadok", "Roi Reichart"],
+    "year": 2026,
+    "venue": "Blog post (under review)",
+    "abstract": "As AI research increasingly intersects with other scientific disciplines, researchers face trade-offs in choosing publication venues and reaching relevant communities. We analyze approximately 312,000 publications across 42 venues from 2017 to 2025, finding increasing AI representation outside traditional AI venues alongside a declining proportion of interdisciplinary AI work within them. An exploratory survey of 34 researchers highlights tensions between community belonging, recognition, and reviewing practices. We discuss how researchers and publication venues can strengthen scientific exchange across disciplines.",
+    "pdf_link": null,
+    "github_repo": null,
+    "poster": null,
+    "video": null,
+    "project_page": "https://omer6nahum.github.io/multidisciplinary-ai/",
+    "bibtex": "@misc{nahum-peled-cohen-2026manyhomes,\n  title = {The Many Homes of Multidisciplinary {AI}: The Publication Dilemma and Scientific Exchange},\n  author = {Nahum, Omer and Peled-Cohen, Lotem and Jabarin, Mahmoud and Zadok, Maya and Reichart, Roi},\n  year = {2026},\n  howpublished = {Blog post},\n  url = {https://omer6nahum.github.io/multidisciplinary-ai/}\n}"
+  },
   {
     "title": "Same Behavior, Different Stakes: Rethinking How We Study, Interpret, and Shape LLM Decision-making",
     "authors": ["Omer Madmon*", "Omer Nahum*", "Roi Reichart"],
