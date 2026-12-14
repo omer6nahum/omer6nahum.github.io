@@ -20,6 +20,7 @@ async function renderPublications(containerId) {
       pub.github_repo ? `<a class="btn-link" href="${pub.github_repo}" target="_blank" rel="noopener">Code</a>` : '',
       pub.poster      ? `<a class="btn-link" href="${pub.poster}" target="_blank" rel="noopener">Poster</a>` : '',
       pub.video       ? `<a class="btn-link" href="${pub.video}" target="_blank" rel="noopener">Video</a>` : '',
+      pub.blog_link ? `<a class="btn-link" href="${pub.blog_link}" target="_blank" rel="noopener">Blog Post</a>` : '',
     ].filter(Boolean).join('');
 
     const authors = pub.authors
